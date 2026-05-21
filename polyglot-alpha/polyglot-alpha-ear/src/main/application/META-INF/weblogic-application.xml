@@ -6,8 +6,4 @@
         <param-name>webapp.encoding.default</param-name>
         <param-value>UTF-8</param-value>
     </application-param>
-    <prefer-application-packages>
-        <package-name>org.graalvm.*</package-name>
-        <package-name>com.oracle.truffle.*</package-name>
-    </prefer-application-packages>
 </weblogic-application>
