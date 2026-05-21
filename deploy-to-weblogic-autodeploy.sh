@@ -6,7 +6,7 @@ set -euo pipefail
 # AdminServer is running.
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-DOMAIN_HOME="${DOMAIN_HOME:-/home/tzezula/oracle/Middleware/Oracle_Home/user_projects/domains/base_domain}"
+DOMAIN_HOME="${DOMAIN_HOME:-${HOME}/oracle/Middleware/Oracle_Home/user_projects/domains/base_domain}"
 AUTODEPLOY_DIR="${DOMAIN_HOME}/autodeploy"
 
 mkdir -p "${AUTODEPLOY_DIR}"
